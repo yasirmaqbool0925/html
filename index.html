@@ -1,12 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Logicrivo builds custom software for businesses.">
+  <title>Logicrivo | Software Solutions</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #101820;
+      --panel: #182630;
+      --text: #edf5f6;
+      --muted: #bed0d4;
+      --accent: #64e0cb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    header, main, footer {
+      width: min(68rem, 90%);
+      margin-inline: auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-block: 1.25rem;
+      border-bottom: 1px solid #39505b;
+    }
+    .brand { font-size: 1.35rem; font-weight: 750; }
+    nav { display: flex; gap: 1.25rem; }
+    a { color: var(--accent); text-underline-offset: 0.25em; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    .hero { padding-block: clamp(3rem, 9vw, 7rem); }
+    h1, h2, h3 { line-height: 1.15; }
+    h1 { max-width: 15ch; margin: 0; font-size: clamp(2.8rem, 7vw, 5rem); }
+    h2 { font-size: 2rem; }
+    p { max-width: 58ch; color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+      gap: 1rem;
+    }
+    article { padding: 1.4rem; background: var(--panel); border-radius: 0.8rem; }
+    article h3 { margin-top: 0; }
+    article p { margin-bottom: 0; }
+    #contact { padding-block: 3rem; }
+    footer { padding-block: 1rem; border-top: 1px solid #39505b; }
+  </style>
 </head>
 <body>
-    <h1>Yasir</h1>
-    <p>testing</p>
+  <header>
+    <span class="brand">Logicrivo</span>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="intro-title">
+      <h1 id="intro-title">Software built for the way you work.</h1>
+      <p>We build web, mobile, and desktop applications around the tasks your business handles every day.</p>
+      <a href="#contact">Discuss your project</a>
+    </section>
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Our services</h2>
+      <div class="grid">
+        <article>
+          <h3>Web applications</h3>
+          <p>Give customers a place to book services, track orders, or manage their accounts.</p>
+        </article>
+        <article>
+          <h3>Mobile applications</h3>
+          <p>Help teams capture information and share updates while they are out in the field.</p>
+        </article>
+        <article>
+          <h3>Custom software</h3>
+          <p>Bring scattered spreadsheets and repetitive tasks into one tool built for your team.</p>
+        </article>
+      </div>
+    </section>
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Tell us about your project</h2>
+      <p>What takes up more of your team's time than it should? Tell us how you handle it today.</p>
+      <a href="mailto:contact@logicrivo.com">contact@logicrivo.com</a>
+    </section>
+  </main>
+  <footer>
+    <p>Logicrivo</p>
+    <p>Built on logic. Driven by ideas.</p>
+  </footer>
 </body>
 </html>
